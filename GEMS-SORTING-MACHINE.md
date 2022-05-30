@@ -1,7 +1,6 @@
 # NEED STATEMENT 
-  ##   A Chocolate factory has to sepaterate the chocolate based on its colour.
-  ##    As its difficult to sort it by workers the factory owner needs an automatic colour sorting machine to make work easier.
-  
+  ##  A Chocolate factory has to sepaterate the chocolate based on its colour.
+  ##  As its difficult to sort it by workers the factory owner needs an automatic colour sorting machine to make work easier.
 |SI no.|Qestions|Answer|Objective/Function/Constraint|
 |------|--------|------|-----------------------------|
 |1|Is the machine automatic or normal|The machine is automatic|Objective|
@@ -9,7 +8,8 @@
 |3|what should be the coast of the machine|4000|Constraint|
 |4|Is this a machine user friendly|yes|Objective|
 |5|What should be the weight of the machine|4 kg|constraint|
-|6|what should be the size of machine|4 to 5 ft|Constraint|
+|6|what should be the size of machine|4-5ft|constraint|
+|SI no.|Qesti the size of machine|4 to 5 ft|Constraint|
 |7|Would you like to have an idicator after sorting|yes|Function|
 |8|What type of indicator you want,LED or music or buzzer or all three|buzzer|Function|
 # Basic survey and requirements
